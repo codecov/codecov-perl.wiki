@@ -52,4 +52,5 @@ $ carton install
 
 ```
 $ carton exec prove -r t
+$ carton exec prove -r xt # lint
 ```
